@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fff5eb;
+    text-align: center;
+}
+
+header {
+    background-color: #e85d04;
+    color: white;
+    padding: 25px;
+}
+
+nav {
+    background-color: #333;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+}
+
+h2 {
+    color: #d9480f;
+}
+
+.food {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+button {
+    background-color: #e85d04;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #9d3900;
+}
+
+section {
+    padding: 20px;
+}
